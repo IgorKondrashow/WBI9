@@ -1,0 +1,383 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Айболит - Современная клиника для всей семьи</title>
+    
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    
+    <!-- Bootstrap Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+    
+    <!-- Наши дополнительные стили -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Навигация -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-primary sticky-top">
+        <div class="container">
+            <a class="navbar-brand fw-bold fs-3" href="index.html">
+                <i class="bi bi-heart-pulse-fill me-2"></i>Айболит
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link active" href="index.html">Главная</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="doctors.html">Врачи</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="about.html">О нас</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Герой-секция (рекламный блок) -->
+    <section class="hero-section">
+        <div class="container h-100">
+            <div class="row h-100 align-items-center">
+                <div class="col-lg-6 text-white">
+                    <h1 class="display-3 fw-bold mb-4">Ваше здоровье — наша главная забота</h1>
+                    <p class="lead mb-4">Современная клиника с передовым оборудованием и опытными специалистами. Работаем для вас 24/7.</p>
+                    <div class="d-flex gap-3">
+                        <a href="#appointment" class="btn btn-light btn-lg px-4">Записаться онлайн</a>
+                        <a href="doctors.html" class="btn btn-outline-light btn-lg px-4">Наши врачи</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Преимущества -->
+    <section class="py-5">
+        <div class="container">
+            <h2 class="text-center mb-5">Почему выбирают нас</h2>
+            <div class="row g-4">
+                <div class="col-md-4">
+                    <div class="card h-100 border-0 shadow-sm text-center p-4">
+                        <div class="feature-icon bg-primary bg-gradient text-white rounded-circle mx-auto mb-3">
+                            <i class="bi bi-tools fs-1"></i>
+                        </div>
+                        <h4>Современное оборудование</h4>
+                        <p class="text-muted">Экспертный класс техники для точной диагностики и эффективного лечения</p>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="card h-100 border-0 shadow-sm text-center p-4">
+                        <div class="feature-icon bg-primary bg-gradient text-white rounded-circle mx-auto mb-3">
+                            <i class="bi bi-person-badge fs-1"></i>
+                        </div>
+                        <h4>Опытные врачи</h4>
+                        <p class="text-muted">Специалисты с опытом работы от 10 лет, кандидаты и доктора медицинских наук</p>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="card h-100 border-0 shadow-sm text-center p-4">
+                        <div class="feature-icon bg-primary bg-gradient text-white rounded-circle mx-auto mb-3">
+                            <i class="bi bi-clock-history fs-1"></i>
+                        </div>
+                        <h4>Круглосуточно</h4>
+                        <p class="text-muted">Работаем 24/7 без выходных и праздников. Всегда готовы прийти на помощь</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Акция -->
+    <section class="py-5 bg-primary bg-gradient text-white">
+        <div class="container text-center">
+            <h2 class="display-5 fw-bold mb-4">Специальное предложение</h2>
+            <p class="lead mb-4">Первичный прием со скидкой 20% при записи онлайн</p>
+            <div class="row justify-content-center">
+                <div class="col-md-6">
+                    <div class="bg-white text-dark p-4 rounded-4 shadow-lg">
+                        <div class="row">
+                            <div class="col-4">
+                                <div class="display-4 fw-bold text-primary" id="days">15</div>
+                                <div class="text-muted">дней</div>
+                            </div>
+                            <div class="col-4">
+                                <div class="display-4 fw-bold text-primary" id="hours">08</div>
+                                <div class="text-muted">часов</div>
+                            </div>
+                            <div class="col-4">
+                                <div class="display-4 fw-bold text-primary" id="minutes">32</div>
+                                <div class="text-muted">минут</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <a href="#appointment" class="btn btn-light btn-lg mt-4">Записаться со скидкой</a>
+        </div>
+    </section>
+
+    <!-- Услуги -->
+    <section class="py-5">
+        <div class="container">
+            <h2 class="text-center mb-5">Наши услуги</h2>
+            <div class="row g-4">
+                <div class="col-md-4 col-lg-2">
+                    <div class="service-card text-center p-3">
+                        <div class="service-icon mb-3">
+                            <i class="bi bi-heart-pulse fs-1 text-primary"></i>
+                        </div>
+                        <h6>Терапия</h6>
+                    </div>
+                </div>
+                <div class="col-md-4 col-lg-2">
+                    <div class="service-card text-center p-3">
+                        <div class="service-icon mb-3">
+                            <i class="bi bi-heart fs-1 text-primary"></i>
+                        </div>
+                        <h6>Кардиология</h6>
+                    </div>
+                </div>
+                <div class="col-md-4 col-lg-2">
+                    <div class="service-card text-center p-3">
+                        <div class="service-icon mb-3">
+                            <i class="bi bi-brain fs-1 text-primary"></i>
+                        </div>
+                        <h6>Неврология</h6>
+                    </div>
+                </div>
+                <div class="col-md-4 col-lg-2">
+                    <div class="service-card text-center p-3">
+                        <div class="service-icon mb-3">
+                            <i class="bi bi-scissors fs-1 text-primary"></i>
+                        </div>
+                        <h6>Хирургия</h6>
+                    </div>
+                </div>
+                <div class="col-md-4 col-lg-2">
+                    <div class="service-card text-center p-3">
+                        <div class="service-icon mb-3">
+                            <i class="bi bi-activity fs-1 text-primary"></i>
+                        </div>
+                        <h6>Диагностика</h6>
+                    </div>
+                </div>
+                <div class="col-md-4 col-lg-2">
+                    <div class="service-card text-center p-3">
+                        <div class="service-icon mb-3">
+                            <i class="bi bi-capsule fs-1 text-primary"></i>
+                        </div>
+                        <h6>Стоматология</h6>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Форма записи на прием -->
+    <section id="appointment" class="py-5 bg-light">
+        <div class="container">
+            <div class="row justify-content-center">
+                <div class="col-lg-8">
+                    <div class="card border-0 shadow-lg">
+                        <div class="card-body p-5">
+                            <h2 class="text-center mb-4">Записаться на прием</h2>
+                            
+                            <!-- Сообщение об успехе (скрыто) -->
+                            <div id="successMessage" class="alert alert-success text-center d-none">
+                                <i class="bi bi-check-circle-fill fs-1"></i>
+                                <h4 class="mt-2">Заявка отправлена!</h4>
+                                <p>Мы свяжемся с вами в ближайшее время для подтверждения.</p>
+                            </div>
+                            
+                            <!-- Форма -->
+                            <form id="appointmentForm">
+                                <div class="row g-3">
+                                    <div class="col-md-6">
+                                        <label class="form-label">Ваше имя</label>
+                                        <input type="text" class="form-control form-control-lg" required>
+                                    </div>
+                                    <div class="col-md-6">
+                                        <label class="form-label">Телефон</label>
+                                        <input type="tel" class="form-control form-control-lg" placeholder="+7 (999) 123-45-67" required>
+                                    </div>
+                                    <div class="col-md-6">
+                                        <label class="form-label">Email</label>
+                                        <input type="email" class="form-control form-control-lg" required>
+                                    </div>
+                                    <div class="col-md-6">
+                                        <label class="form-label">Выберите врача</label>
+                                        <select class="form-select form-select-lg">
+                                            <option selected>Иванов И.И. - Терапевт</option>
+                                            <option>Петрова Е.С. - Кардиолог</option>
+                                            <option>Сидоров А.П. - Невролог</option>
+                                            <option>Соколова А.В. - Гинеколог</option>
+                                            <option>Козлов Д.Н. - Хирург</option>
+                                        </select>
+                                    </div>
+                                    <div class="col-md-6">
+                                        <label class="form-label">Желаемая дата</label>
+                                        <input type="date" class="form-control form-control-lg">
+                                    </div>
+                                    <div class="col-md-6">
+                                        <label class="form-label">Желаемое время</label>
+                                        <select class="form-select form-select-lg">
+                                            <option>09:00</option>
+                                            <option>10:00</option>
+                                            <option>11:00</option>
+                                            <option>12:00</option>
+                                            <option>13:00</option>
+                                            <option>14:00</option>
+                                            <option>15:00</option>
+                                            <option>16:00</option>
+                                            <option>17:00</option>
+                                        </select>
+                                    </div>
+                                    <div class="col-12">
+                                        <label class="form-label">Комментарий</label>
+                                        <textarea class="form-control" rows="3" placeholder="Дополнительные пожелания..."></textarea>
+                                    </div>
+                                    <div class="col-12">
+                                        <button type="submit" class="btn btn-primary btn-lg w-100">Отправить заявку</button>
+                                    </div>
+                                </div>
+                            </form>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Отзывы -->
+    <section class="py-5">
+        <div class="container">
+            <h2 class="text-center mb-5">Что говорят наши пациенты</h2>
+            <div class="row g-4">
+                <div class="col-md-4">
+                    <div class="card h-100 border-0 shadow-sm">
+                        <div class="card-body p-4">
+                            <div class="d-flex gap-3 mb-3">
+                                <img src="https://via.placeholder.com/60x60" class="rounded-circle" alt="avatar">
+                                <div>
+                                    <h5 class="mb-1">Анна С.</h5>
+                                    <div class="text-warning">
+                                        <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i>
+                                    </div>
+                                </div>
+                            </div>
+                            <p class="text-muted mb-0">"Отличная клиника! Внимательные врачи, современное оборудование. Обращалась к кардиологу - очень довольна."</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="card h-100 border-0 shadow-sm">
+                        <div class="card-body p-4">
+                            <div class="d-flex gap-3 mb-3">
+                                <img src="https://via.placeholder.com/60x60" class="rounded-circle" alt="avatar">
+                                <div>
+                                    <h5 class="mb-1">Михаил П.</h5>
+                                    <div class="text-warning">
+                                        <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i>
+                                    </div>
+                                </div>
+                            </div>
+                            <p class="text-muted mb-0">"Удобная запись онлайн, приятный интерьер, вежливый персонал. Буду рекомендовать знакомым!"</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="card h-100 border-0 shadow-sm">
+                        <div class="card-body p-4">
+                            <div class="d-flex gap-3 mb-3">
+                                <img src="https://via.placeholder.com/60x60" class="rounded-circle" alt="avatar">
+                                <div>
+                                    <h5 class="mb-1">Елена В.</h5>
+                                    <div class="text-warning">
+                                        <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-half"></i>
+                                    </div>
+                                </div>
+                            </div>
+                            <p class="text-muted mb-0">"Обращались с ребенком к педиатру. Очень чуткий подход, все объяснили, назначили лечение. Спасибо!"</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Футер -->
+    <footer class="bg-dark text-white py-4">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-4">
+                    <h5><i class="bi bi-heart-pulse-fill me-2"></i>Айболит</h5>
+                    <p class="text-white-50">Современная медицина для всей семьи</p>
+                </div>
+                <div class="col-md-4">
+                    <h5>Контакты</h5>
+                    <p class="text-white-50 mb-1"><i class="bi bi-telephone me-2"></i>+7 (495) 123-45-67</p>
+                    <p class="text-white-50 mb-1"><i class="bi bi-envelope me-2"></i>info@aibolit.ru</p>
+                    <p class="text-white-50"><i class="bi bi-geo-alt me-2"></i>г. Москва, ул. Медицинская, 15</p>
+                </div>
+                <div class="col-md-4">
+                    <h5>Режим работы</h5>
+                    <p class="text-white-50 mb-1"><i class="bi bi-clock me-2"></i>Пн-Вс: круглосуточно</p>
+                    <p class="text-white-50"><i class="bi bi-calendar me-2"></i>Без выходных</p>
+                </div>
+            </div>
+            <hr class="text-white-50">
+            <div class="text-center text-white-50">
+                <p class="mb-0">&copy; 2024 Айболит. Все права защищены.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    
+    <!-- Скрипты -->
+    <script>
+        // Таймер для акции
+        function updateTimer() {
+            const endDate = new Date();
+            endDate.setDate(endDate.getDate() + 15);
+            
+            const diff = endDate - new Date();
+            
+            const days = Math.floor(diff / (1000 * 60 * 60 * 24));
+            const hours = Math.floor((diff % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
+            const minutes = Math.floor((diff % (1000 * 60 * 60)) / (1000 * 60));
+            
+            document.getElementById('days').textContent = days.toString().padStart(2, '0');
+            document.getElementById('hours').textContent = hours.toString().padStart(2, '0');
+            document.getElementById('minutes').textContent = minutes.toString().padStart(2, '0');
+        }
+        
+        updateTimer();
+        setInterval(updateTimer, 60000);
+        
+        // Обработка формы
+        document.getElementById('appointmentForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            
+            const form = this;
+            const successMsg = document.getElementById('successMessage');
+            
+            form.style.display = 'none';
+            successMsg.classList.remove('d-none');
+            
+            setTimeout(() => {
+                form.reset();
+                form.style.display = 'block';
+                successMsg.classList.add('d-none');
+            }, 3000);
+        });
+    </script>
+</body>
+</html>
